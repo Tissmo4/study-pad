@@ -1,0 +1,63 @@
+{
+  "ActiveTool": "钢笔",
+  "Tools": {
+    "钢笔": {
+      "Waveform": "PencilContinuous",
+      "Intensity": 1,
+      "DownPulseIntensity": 0,
+      "UpPulseIntensity": 0.30000000447034836
+    },
+    "铅笔": {
+      "Waveform": "PencilContinuous",
+      "Intensity": 0.85,
+      "DownPulseIntensity": 0,
+      "UpPulseIntensity": 0
+    },
+    "马克笔": {
+      "Waveform": "MarkerContinuous",
+      "Intensity": 0.95,
+      "DownPulseIntensity": 0,
+      "UpPulseIntensity": 0
+    },
+    "橡皮": {
+      "Waveform": "EraserContinuous",
+      "Intensity": 0.8,
+      "DownPulseIntensity": 0,
+      "UpPulseIntensity": 0.45
+    }
+  },
+  "Events": {
+    "Click": {
+      "Waveform": "Click",
+      "Intensity": 0.3
+    },
+    "Press": {
+      "Waveform": "Press",
+      "Intensity": 0.6
+    },
+    "Release": {
+      "Waveform": "Release",
+      "Intensity": 0.1
+    },
+    "Hover": {
+      "Waveform": "Hover",
+      "Intensity": 0.35
+    },
+    "Success": {
+      "Waveform": "Success",
+      "Intensity": 0.65
+    },
+    "Error": {
+      "Waveform": "Error",
+      "Intensity": 0.8
+    },
+    "BuzzContinuous": {
+      "Waveform": "BuzzContinuous",
+      "Intensity": 0.5
+    },
+    "RumbleContinuous": {
+      "Waveform": "RumbleContinuous",
+      "Intensity": 0.5
+    }
+  }
+}

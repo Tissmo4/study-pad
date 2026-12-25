@@ -1,0 +1,11 @@
+# 构建产物与发布包
+bin/
+obj/
+dist/
+publish-test/
+
+# IDE / 临时文件
+.vs/
+*.user
+*.suo
+*.log
